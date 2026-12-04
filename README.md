@@ -68,8 +68,6 @@ Transfer to hand-authored layouts, evaluated without further training (success r
 | FedProx | 50.5 ± 5.0 | 61.1 ± 11.4 |
 | **FedDIA** | **61.6 ± 3.6** | **74.8 ± 6.7** |
 
-Collision and timeout rates, the local-training references, ablations, a defective-client study and partial participation are in the paper.
-
 ## Setup
 
 Requires Linux, an NVIDIA RTX GPU supported by Isaac Sim 5.1, and Docker with the NVIDIA Container Toolkit. Everything runs inside the container.
